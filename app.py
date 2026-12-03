@@ -26,4 +26,4 @@ interface = gr.Interface(fn=classify_image,
                          description="Upload an image and classify it using Vision Transformer (ViT)")
 
 # Launch the app
-interface.launch()
+interface.launch(server_name="0.0.0.0")
